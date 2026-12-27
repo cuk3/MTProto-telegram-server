@@ -1,6 +1,6 @@
 # 🛡 Обход блокировки телеграм в России с помощью MTProto прокси
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/license/mit "Текст лицензии MIT на сайте Open Source Initiative")
 [![Docker](https://img.shields.io/badge/Docker-nineseconds%2Fmtg%3A2-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/nineseconds/mtg)
 [![Telegram](https://img.shields.io/badge/Канал-@telegaLIFEpls-26A5E4?logo=telegram&logoColor=white)](https://t.me/telegaLIFEpls)
 
@@ -9,6 +9,9 @@
 ---
 
 ## Быстрый старт
+
+> [!WARNING]
+> Если прокси уже работает, не запускайте установщик повторно. При каждом запуске скрипт создаёт новый секрет, перезаписывает `/opt/mtg/config.toml` и заменяет контейнер `mtg`. Старая ссылка для подключения перестанет работать.
 
 ```bash
 ssh root@YOUR_IP_ADDRESS
@@ -77,6 +80,9 @@ ssh root@YOUR_IP_ADDRESS
 ```
 
 ### 2. Запустите скрипт
+
+> [!WARNING]
+> При повторной установке старая ссылка перестанет работать. Перед запуском прочитайте [предупреждение в начале инструкции](#быстрый-старт).
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/cuk3/MTProto-telegram-server/main/install.sh)
